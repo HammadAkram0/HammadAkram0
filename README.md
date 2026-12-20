@@ -15,7 +15,7 @@
 | Databases and languages | SQL and T-SQL, Azure SQL, MySQL, PostgreSQL, Python (PySpark), KQL |
 | Automation | Power Automate, Logic Apps |
 
-4+ years of experience across BI engineering and analytics engineering, from data integration and semantic modelling to executive dashboards and performance tuning.
+5+ years of experience across BI engineering and analytics engineering, from data integration and semantic modelling to executive dashboards and performance tuning.
 
 ## Certifications
 
